@@ -36,6 +36,14 @@ def main():
         sha256_hash = "N/A"
         file_size_mb = "~9.3 MB"
 
+    # Load volume EPUBs if available
+    volumes_json_path = "website/download/books/volumes.json"
+    volumes_by_num = {}
+    if os.path.exists(volumes_json_path):
+        with open(volumes_json_path, "r", encoding="utf-8") as f:
+            v_list = json.load(f)
+            volumes_by_num = {v["book"]: v for v in v_list}
+
     # Group chapters by book
     chapters_by_book = {b["book"]: [] for b in books}
     for ch in chapters:
@@ -61,6 +69,19 @@ def main():
         # Open the first book by default for immediate preview
         open_attr = "open" if b_num == 1 else ""
 
+        # Volume download button if volume EPUB exists
+        vol_info = volumes_by_num.get(b_num)
+        vol_dl_html = ""
+        if vol_info:
+            vol_dl_html = f"""
+            <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 16px; background: var(--bg-secondary); border-bottom: 1px solid var(--border-color); font-size: 0.88rem;">
+              <span style="color: var(--text-muted);">Book {b_num} · {ch_count} Chapters ({vol_info['size_kb']:.0f} KB)</span>
+              <a href="{vol_info['path']}" class="btn-primary" style="width: auto; padding: 6px 14px; font-size: 0.82rem; min-height: unset; gap: 6px;" download>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                Download Book {b_num} EPUB
+              </a>
+            </div>"""
+
         ch_items_html = []
         for ch in b_chapters:
             ch_num = ch["chapter"]
@@ -84,6 +105,7 @@ def main():
             </div>
             <svg class="book-toggle-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
           </summary>
+          {vol_dl_html}
           <div class="chapter-grid" id="grid-book-{b_num}">
             {"".join(ch_items_html)}
           </div>
@@ -757,6 +779,25 @@ def main():
     if os.path.exists("website/read.html"):
         os.remove("website/read.html")
 
+    # Volume EPUB Cards for Download Page
+    volume_cards = []
+    if os.path.exists("website/download/books/volumes.json"):
+        with open("website/download/books/volumes.json", "r", encoding="utf-8") as f:
+            v_data = json.load(f)
+            for v in v_data:
+                volume_cards.append(f"""
+        <div class="app-item" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <strong style="color: var(--accent-color);">Book {v['book']}: {v['title']}</strong>
+            <span style="color: var(--text-muted); font-size: 0.82rem; display: block; margin-top: 4px;">{v['chapters']} chapters · {v['words']:,} words ({v['size_kb']:.0f} KB)</span>
+          </div>
+          <a href="{v['path']}" class="btn-primary" style="margin-top: 10px; width: 100%; padding: 7px 12px; font-size: 0.82rem; min-height: unset; justify-content: center; gap: 6px;" download>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+            Download Book {v['book']}
+          </a>
+        </div>""")
+    volume_cards_html = "".join(volume_cards)
+
     # =========================================================================
     # 3. Generate website/download.html
     # =========================================================================
@@ -954,6 +995,14 @@ def main():
           <td><span class="checksum-code">{sha256_hash}</span></td>
         </tr>
       </table>
+
+      <h3 style="text-align: left; margin: 36px 0 8px 0; color: var(--accent-color);">Download by Volume (13 Canonical Books)</h3>
+      <p style="text-align: left; color: var(--text-muted); font-size: 0.88rem; margin: 0 0 16px 0; line-height: 1.5;">
+        Prefer reading volume-by-volume? Download lightweight individual volume EPUBs for faster indexing on e-ink readers and mobile devices:
+      </p>
+      <div class="apps-grid" style="margin-bottom: 32px;">
+        {volume_cards_html}
+      </div>
 
       <h3 style="text-align: left; margin: 32px 0 12px 0; color: var(--accent-color);">Recommended E-Readers</h3>
       <div class="apps-grid">

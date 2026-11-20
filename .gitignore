@@ -12,6 +12,12 @@ node_modules/
 # OS
 .DS_Store
 Thumbs.db
+.obsidian/
+.smart-env/
+vault/.smart-env/
+
+# Graphify cache
+graphify-out/cache/ast/
 
 # Raw EPUB extraction scratch
 epub_extracted/

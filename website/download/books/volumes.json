@@ -1,0 +1,132 @@
+[
+  {
+    "book": 1,
+    "title": "The Mediocre Youth",
+    "filename": "Book_01_The_Mediocre_Youth.epub",
+    "path": "/download/books/Book_01_The_Mediocre_Youth.epub",
+    "size_kb": 499.7,
+    "sha256": "13a72a93a3540b863fa9aa95cdd2f8b4c2d5925b27e952264db2825014d52893",
+    "chapters": 64,
+    "words": 85615
+  },
+  {
+    "book": 2,
+    "title": "The Bloody Image of Cultivation",
+    "filename": "Book_02_The_Bloody_Image_of_Cultivation.epub",
+    "path": "/download/books/Book_02_The_Bloody_Image_of_Cultivation.epub",
+    "size_kb": 606.2,
+    "sha256": "c69063a103266b458546f04ab09dfb4473d3c4faaa767ebb0d6f3f05f7d5f3d9",
+    "chapters": 76,
+    "words": 138377
+  },
+  {
+    "book": 3,
+    "title": "Famous in the Sea of Devils",
+    "filename": "Book_03_Famous_in_the_Sea_of_Devils.epub",
+    "path": "/download/books/Book_03_Famous_in_the_Sea_of_Devils.epub",
+    "size_kb": 634.3,
+    "sha256": "b3aca60733c9259dce8bc2206024e132701437be6f35e08a8e05d2e598057f44",
+    "chapters": 60,
+    "words": 162279
+  },
+  {
+    "book": 4,
+    "title": "Clean Sweep",
+    "filename": "Book_04_Clean_Sweep.epub",
+    "path": "/download/books/Book_04_Clean_Sweep.epub",
+    "size_kb": 1245.5,
+    "sha256": "04555d37546f1bc7f655ec7ef5411506b59b954dc6b1420c9fb84a6b57441724",
+    "chapters": 195,
+    "words": 428125
+  },
+  {
+    "book": 5,
+    "title": "Cultivation Planet Crystal",
+    "filename": "Book_05_Cultivation_Planet_Crystal.epub",
+    "path": "/download/books/Book_05_Cultivation_Planet_Crystal.epub",
+    "size_kb": 629.1,
+    "sha256": "5eb716f54c2402c3c548e3a5de5d8487d52c234f8a53e5f2628aca5c1abc82a4",
+    "chapters": 78,
+    "words": 149041
+  },
+  {
+    "book": 6,
+    "title": "Arriving on Tian Yun",
+    "filename": "Book_06_Arriving_on_Tian_Yun.epub",
+    "path": "/download/books/Book_06_Arriving_on_Tian_Yun.epub",
+    "size_kb": 1147.0,
+    "sha256": "5349ba6e7efde9531fccbc2d5e98f4a833bebee32fc931d6bee63178e5befb1f",
+    "chapters": 185,
+    "words": 371908
+  },
+  {
+    "book": 7,
+    "title": "Fame Shakes Allheaven Star System",
+    "filename": "Book_07_Fame_Shakes_Allheaven_Star_System.epub",
+    "path": "/download/books/Book_07_Fame_Shakes_Allheaven_Star_System.epub",
+    "size_kb": 1443.4,
+    "sha256": "0a0d034e5844948ec1cf2d3c9483be51575d2da4df4e4f61b5de94362fac031c",
+    "chapters": 263,
+    "words": 491742
+  },
+  {
+    "book": 8,
+    "title": "Alliance's Secret",
+    "filename": "Book_08_Alliances_Secret.epub",
+    "path": "/download/books/Book_08_Alliances_Secret.epub",
+    "size_kb": 1253.3,
+    "sha256": "49e8f0e1ed7af2394505817d062852659cefe19501f6e4aba33d7e9645cf7569",
+    "chapters": 222,
+    "words": 410141
+  },
+  {
+    "book": 9,
+    "title": "Peak of the Cloud Sea",
+    "filename": "Book_09_Peak_of_the_Cloud_Sea.epub",
+    "path": "/download/books/Book_09_Peak_of_the_Cloud_Sea.epub",
+    "size_kb": 1764.4,
+    "sha256": "54993067568b0a3663c057b1c301867c63293c74290cc4cf45076bc0d56125fd",
+    "chapters": 338,
+    "words": 629122
+  },
+  {
+    "book": 10,
+    "title": "Rampage Through the Inner Realm",
+    "filename": "Book_10_Rampage_Through_the_Inner_Realm.epub",
+    "path": "/download/books/Book_10_Rampage_Through_the_Inner_Realm.epub",
+    "size_kb": 857.6,
+    "sha256": "0477ee1aa056d1f07a744576baa3880b257fde80399ce4f6098c74800399534b",
+    "chapters": 135,
+    "words": 242353
+  },
+  {
+    "book": 11,
+    "title": "Mysteries of the Ancient Era",
+    "filename": "Book_11_Mysteries_of_the_Ancient_Era.epub",
+    "path": "/download/books/Book_11_Mysteries_of_the_Ancient_Era.epub",
+    "size_kb": 1034.0,
+    "sha256": "a651bae2e95e46720a5b0d531842105bbd1c7ba0178f1f80d1da6b09e229c7db",
+    "chapters": 181,
+    "words": 316765
+  },
+  {
+    "book": 12,
+    "title": "Tenth Sun of the Immortal Astral Continent",
+    "filename": "Book_12_Tenth_Sun_of_the_Immortal_Astral_Continent.epub",
+    "path": "/download/books/Book_12_Tenth_Sun_of_the_Immortal_Astral_Continent.epub",
+    "size_kb": 1170.1,
+    "sha256": "77e3d2f38e3a9c25104f6ebbc9022f018b4d512ec6693613f5effa6d084c2729",
+    "chapters": 209,
+    "words": 378133
+  },
+  {
+    "book": 13,
+    "title": "Light of the Coming End",
+    "filename": "Book_13_Light_of_the_Coming_End.epub",
+    "path": "/download/books/Book_13_Light_of_the_Coming_End.epub",
+    "size_kb": 651.8,
+    "sha256": "500bf8da917207d87c90348e8797fa8aacd6beaefff88981a56ef6a5d04e4d49",
+    "chapters": 87,
+    "words": 156588
+  }
+]
